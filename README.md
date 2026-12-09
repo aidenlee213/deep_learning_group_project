@@ -1,4 +1,4 @@
-# Traffic Sign Recognition System (GTSRB)
+# Traffic Sign Recognition System
 
 Course: `03CIT5005 - Deep Learning` (Group Project)
 
